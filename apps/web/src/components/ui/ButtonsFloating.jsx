@@ -6,7 +6,7 @@ import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import { faTruck } from "@fortawesome/free-solid-svg-icons";
 import { mediaQuery } from "../../styles/constants/index.js";
 
-const WHATSAPP_PHONE = "51932508739";
+const WHATSAPP_PHONE = "51980594655";
 const WHATSAPP_TEXT = encodeURIComponent(
   "Hola, estoy interesado en su vino sin alcohol"
 );

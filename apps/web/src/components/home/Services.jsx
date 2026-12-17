@@ -3,7 +3,7 @@ import styled from "styled-components";
 import { ImgUnidad1, ImgUnidad3, ImgUnidad6 } from "../../images";
 import { Button } from "../ui";
 
-const WHATSAPP_PHONE = "51932508739";
+const WHATSAPP_PHONE = "51980594655";
 
 export const Services = ({ onEventGaClickButton }) => {
   const arraysWine = [
