@@ -47,7 +47,7 @@ export const ButtonsFloating = () => {
         href={`https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${WHATSAPP_TEXT}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contactar por WhatsApp al 932 508 739"
+        aria-label="Contactar por WhatsApp al 980 594 655"
         $isOpen={isOpen}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
@@ -67,7 +67,7 @@ export const ButtonsFloating = () => {
                 </TruckWrapper>
                 <span>Atención inmediata</span>
               </TopRow>
-              <PhoneNumber>932 508 739</PhoneNumber>
+              <PhoneNumber>980 594 655</PhoneNumber>
             </ContentGroup>
           </ExpandableInner>
         </ExpandableWrapper>
